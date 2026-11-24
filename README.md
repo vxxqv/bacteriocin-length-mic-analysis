@@ -1,5 +1,7 @@
 # Bacteriocin activity and protein sequence analysis
 
+[Versioned research archive](https://doi.org/10.5281/zenodo.22065858)
+
 This repository holds the data, code, sequence predictions, and figures for our study of bacteriocin activity. The original dataset has 47 MIC records for 22 proteins. An expanded analysis adds a published six-pyocin panel tested against the same 29 isolates, plus separate L-pyocin and S6 isolate panels. MICs, inhibition zones, spot responses, and biofilm readings are analysed as different outcomes.
 
 In the six-pyocin panel, longer proteins and proteins with more predicted disorder tended to inhibit more isolates. Both sequence features tracked each other, and the six-protein screen is exploratory. In matched numeric MICs, the shorter SX1 had a lower value than the closely related SX2 in 14 of 17 non-tied isolate pairs. The code includes every tested feature, pairwise MIC comparison, and exact test result.
