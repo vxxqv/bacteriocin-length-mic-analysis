@@ -1,5 +1,9 @@
 # Bacteriocin activity and protein sequence analysis
 
+[![Repository checks](https://github.com/vxxqv/bacteriocin-length-mic-analysis/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/bacteriocin-length-mic-analysis/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 [Versioned research archive](https://doi.org/10.5281/zenodo.22065858)
 
 This repository holds the data, code, sequence predictions, and figures for our study of bacteriocin activity. The original dataset has 47 MIC records for 22 proteins. An expanded analysis adds a published six-pyocin panel tested against the same 29 isolates, plus separate L-pyocin and S6 isolate panels. MICs, inhibition zones, spot responses, and biofilm readings are analysed as different outcomes.
