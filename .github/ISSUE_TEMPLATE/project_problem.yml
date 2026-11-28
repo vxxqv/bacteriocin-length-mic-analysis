@@ -1,0 +1,29 @@
+name: Report a project problem
+description: Report an installation problem, unexpected result, or documentation error.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for public issues. For security issues, use the [private reporting form](https://github.com/vxxqv/bacteriocin-length-mic-analysis/security/advisories/new).
+        Identify the release and affected file in reports about the archive. The software license covers project-authored code.
+  - type: input
+    id: environment
+    attributes:
+      label: Version or commit and environment
+      description: Include the operating system and the Python version if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you run or read?
+      description: Include the command, example or documentation link.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: Share only relevant output that is suitable for public posting.
+    validations:
+      required: true
